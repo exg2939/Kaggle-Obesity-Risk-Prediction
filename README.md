@@ -9,7 +9,9 @@ This project used machine learning to predict the risk of obesity in individuals
 
 This dataset came from Multi-Class Prediction of Obesity Risk, Kaggle Playground Series - Season 4, Episode 2. It contains biological, demographic, and lifestyle data, all of which may be associated with obesity levels.
 
-The prediction target is N0beyesdad, which is a categorical variable containing the seven obesity classes in this dataset. Before actually training the models I removed the ID column and also separated all categorical and numerical data. I also had to use StandardScalar to standardize numerical features.
+The prediction target is N0beyesdad, which is a categorical variable containing the seven obesity classes in this dataset. Before actually training the models I removed the ID column and also separated all categorical and numerical data. I also had to use StandardScalar to standardize numerical features. I used the IQR method to identify if there were any outliers, but no data seemed to be an error as all the outliers were in Age, and none of the values seemed like an error.
+
+
 
 Rows: 13,840
 Columns: 17
