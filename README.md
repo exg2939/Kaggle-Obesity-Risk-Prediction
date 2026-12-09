@@ -15,6 +15,8 @@ The prediction target is N0beyesdad, which is a categorical variable containing 
 
 <img width="1188" height="590" alt="download" src="https://github.com/user-attachments/assets/f4fe87b3-2a90-4a90-b062-9c241ff9a7b2" />
 
+This figure shows the distribution of all the obesity classes in the training dataset. Obesity Type III represented the largest group in this dataset, followed by obesity type II and normal weight. Meanwhile overweight I and II represented the smallest groups in this dataset.
+
 <img width="1097" height="790" alt="download (1)" src="https://github.com/user-attachments/assets/651f4e90-b06b-4ae0-b367-69f71214bca1" />
 
 <img width="1189" height="690" alt="download (2)" src="https://github.com/user-attachments/assets/de9a9680-1c56-4b44-978d-f59f641b5190" />
