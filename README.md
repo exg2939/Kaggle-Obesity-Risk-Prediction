@@ -11,6 +11,9 @@ This dataset came from Multi-Class Prediction of Obesity Risk, Kaggle Playground
 
 The prediction target is N0beyesdad, which is a categorical variable containing the seven obesity classes in this dataset. Before actually training the models I removed the ID column and also separated all categorical and numerical data. I also had to use StandardScalar to standardize numerical features.
 
+Rows: 13,840
+Columns: 17
+
 ## Feature Overview
 
 The dataset contains 16 predictor variables, consisting of 8 numerical and 8 categorical features. These variables describe demographic, physical, and lifestyle characteristics used to predict obesity classification.
@@ -106,7 +109,7 @@ If I continued this project, I would for a way to improve the accuracy between s
 ### How to Reproduce Results
 
 The project was developed in Python with Colab. To reproduce analysis and results:
-1. Download the dataset below
+1. Download in the files (test (2).csv and train (2).csv)
 2. Open the notebook in Colab
 3. Upload both datasets
 4. Run the notebook in order
