@@ -11,6 +11,7 @@ This dataset came from Multi-Class Prediction of Obesity Risk, Kaggle Playground
 
 The prediction target is N0beyesdad, which is a categorical variable containing the seven obesity classes in this dataset. Before actually training the models I removed the ID column and also separated all categorical and numerical data. I also had to use StandardScalar to standardize numerical features.
 
+## Images
 
 
 <img width="1188" height="590" alt="download" src="https://github.com/user-attachments/assets/f4fe87b3-2a90-4a90-b062-9c241ff9a7b2" />
@@ -18,6 +19,8 @@ The prediction target is N0beyesdad, which is a categorical variable containing 
 This figure shows the distribution of all the obesity classes in the training dataset. Obesity Type III represented the largest group in this dataset, followed by obesity type II and normal weight. Meanwhile overweight I and II represented the smallest groups in this dataset.
 
 <img width="1097" height="790" alt="download (1)" src="https://github.com/user-attachments/assets/651f4e90-b06b-4ae0-b367-69f71214bca1" />
+
+This correlation heatmap shows the relationships between between numerical values in the dataset. Weight and age had the highest correlation at 0.44, with weight and height not much behind at 0.42. Age had both of the two lowest correlations here with physical activity frequency (-0.28) and technology usage time (-0.30). The rest of the relationships in the heat map are relatively weak.
 
 <img width="1189" height="690" alt="download (2)" src="https://github.com/user-attachments/assets/de9a9680-1c56-4b44-978d-f59f641b5190" />
 
