@@ -114,6 +114,23 @@ The project was developed in Python with Colab. To reproduce analysis and result
 3. Upload both datasets
 4. Run the notebook in order
 
+### File Overview
+
+README.md
+  Project Description
+
+Obesity_Risk_Kaggle_Project.ipynb
+  Main notebook used to create the model
+
+Images
+  download(1).png
+  download(2).png
+  download(3).png
+
+Dataset
+  test(2).csv
+  train(2).csv
+  
 ### Citations
 
 1. Kaggle (2024), Multi-Class Prediction Prediction of Obesity Risk: Playground Series - Season 4 Episode 2. https://www.kaggle.com/competitions/playground-series-s4e2
