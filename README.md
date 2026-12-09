@@ -22,11 +22,11 @@ The dataset contains 16 predictor variables, consisting of 8 numerical and 8 cat
 | Age | Individual's age | Numerical |
 | Height | Individual's height | Numerical |
 | Weight | Individual's weight | Numerical |
-| FCVC | Frequency of vegetable consumption | Numerical / Ordinal |
+| FCVC | Frequency of vegetable consumption | Numerical |
 | NCP | Number of meals consumed per day | Numerical |
-| CH2O | Daily water consumption | Numerical / Ordinal |
-| FAF | Frequency of physical activity | Numerical / Ordinal |
-| TUE | Time spent using technological devices | Numerical / Ordinal |
+| CH2O | Daily water consumption | Numerical |
+| FAF | Frequency of physical activity | Numerical |
+| TUE | Time spent using technological devices | Numerical |
 
 ### Categorical Features
 
