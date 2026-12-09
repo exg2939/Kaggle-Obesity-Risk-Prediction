@@ -36,6 +36,15 @@ The project was created as a multiclass classification task on Kaggle. The input
 
 Two classification models were used for this project, Logistic Regression which was used as the baseline model and XGBoost used as an additional model. Numerical variables were standardized and categorical variables were one hot coded, and the training dataset was divided into 80% training and 20% validation set using stratified sampling.
 
-## Difficulties and Limitations
+# Training
 
+Logistic Regression was used as the baseline model, then XGBoost was used to if a more complex model could potentially create more accurate results. The XGBoost model used 300 estimators, a maximum tree depth of 6, and a learning rate of 0.05. Subsampling and column sampling were both set at 0.8. These parameters were selected with the help of an LLM
+
+# Difficulties and Limitations
+
+One challenge faced was the difficulty in differentiating between similar classes. As we saw in the confusion matrix Overweight Type I and Overweight Type II were sometimes confused with each other, which could suggest these 2 classes may share some characteristics with each other which could make them harder to differentiate.
+
+Another difficulty or something I had considered is the relationship between height and weight with obesity class. Since these measurements are often already used as BMI, they could provide more than enough information to classify the data. Meaning the models performance should not be used as evidence that lifestyle characteristics can determine obesity classification on their own.
+
+# Performance Comparison
 
