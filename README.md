@@ -3,4 +3,10 @@ Machine learning classification of obesity risk using demographic, biological, a
 
 ## Project Overview
 
-This project used machine learning to predict the risk of obesity in individuals using demographic, lifestyle, and biological data. The main goal of this project is to explore the relationship between different factors and how accurately they can predict obesity.
+This project used machine learning to predict the risk of obesity in individuals using demographic, lifestyle, and biological data. The main goal of this project is to explore the relationship between different factors and how accurately they can predict obesity. Using this dataset from Kaggle, I performed exploratory data analysis, processed categorical and numerical data, and finally developed a classification model for the obesity levels used. I used logistic regression as well as XGBoost. XGBoost achieved a validation rate of 91.06%, which outperform logistic regression which had a validation rate of 86.85%. This shows me that XGBoost was better at identifying patterns in the dataset.
+
+## Dataset
+
+This dataset came from Multi-Class Prediction of Obesity Risk, Kaggle Playground Series - Season 4, Episode 2. It contains biological, demographic, and lifestyle data, all of which may be associated with obesity levels.
+
+The prediction target is N0beyesdad, which is a categorical variable containing the seven obesity classes in this dataset.
