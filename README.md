@@ -72,7 +72,7 @@ The most important features for this model happened to be Gender and Weight in t
 
 If I continued this project, I would for a way to improve the accuracy between similar classes to reduce the confusion between those 2. I would also like to see how well it'd perform with data outside of this dataset to put it to a real world test.
 
-# How to Reproduce Results
+### How to Reproduce Results
 
 The project was developed in Python with Colab. To reproduce analysis and results:
 1. Download the dataset below
@@ -80,7 +80,7 @@ The project was developed in Python with Colab. To reproduce analysis and result
 3. Upload both datasets
 4. Run the notebook in order
 
-# Citations
+### Citations
 
 1. Kaggle (2024), Multi-Class Prediction Prediction of Obesity Risk: Playground Series - Season 4 Episode 2. https://www.kaggle.com/competitions/playground-series-s4e2
 2. XGBoost Developers. XGBoost documentation. https://xgboost.readthedocs.io/
