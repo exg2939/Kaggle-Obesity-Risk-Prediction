@@ -19,3 +19,6 @@ The prediction target is N0beyesdad, which is a categorical variable containing 
 
 <img width="1189" height="690" alt="download (2)" src="https://github.com/user-attachments/assets/de9a9680-1c56-4b44-978d-f59f641b5190" />
 
+<img width="552" height="470" alt="download (3)" src="https://github.com/user-attachments/assets/0b920e6c-6c64-419e-bb87-9e4bc21286e9" />
+
+
