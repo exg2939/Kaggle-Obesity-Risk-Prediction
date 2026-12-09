@@ -51,15 +51,25 @@ Another difficulty or something I had considered is the relationship between hei
 Accuracy was used to compare both the Logistic Regression and XGBoost. The Kaggle competition score was also used to compare the XGBoost with other models that have been submitted.
 
 | Model | Accuracy Score |
-| --- | --- | --- |
-| Linear Regression | 86.85% |
+|---|---:|
+| Logistic Regression | 86.85% |
 | XGBoost | 91.06% |
 
 XGBoost performed better by 4.21% when compared to logistic regreesion
 
 | Kaggle Leaderboard | Accuracy Score |
-| --- | --- | --- |
+| --- | ---:|
 | Public Leaderboard | 0.91473 |
 | Private Leaderboard | 0.90480 |
+
+The public leaderboard score was slightly higher than the private leaderboard. The results also seemed to consistent with other models that were submitted.
+
+## Conclusion and Future Work
+
+This project showed how demographic, biological, and lifestyle characteristics all can be used to predict obesity classifications with this dataset. XGBoost outperformed the baseline model, Logistic Regression, achieving a validation accuracy of 91.06% and a public Kaggle score of 0.91473.
+
+The most important features for this model happened to be Gender and Weight in this models ability to predict the risk of obesity, but it used several variables overall to do it. But we did see the model struggle a little more when it came to differentiating between similar classes, especially Overweigtht Type I and Overweight Type II.
+
+If I continued this project, I would for a way to improve the accuracy between similar classes to reduce the confusion between those 2. I would also like to see how well it'd perform with data outside of this dataset to put it to a real world test.
 
 
