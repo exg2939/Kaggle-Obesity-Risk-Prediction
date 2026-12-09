@@ -24,6 +24,8 @@ This correlation heatmap shows the relationships between between numerical value
 
 <img width="1189" height="690" alt="download (2)" src="https://github.com/user-attachments/assets/de9a9680-1c56-4b44-978d-f59f641b5190" />
 
+This graph shows us which features contributed the most to the XGBoost model's prediction. Gender (Female) had the highest importance, followed by weight and Gender (Male). Frequency of vegetable consumption (FCVC) was also one of the most important features for this model. Other variables, such as eating habits, family history of overweight, and water consumption were also important for the model. This shows us that the model relied on a combination of demographic, biological, and lifestyle data when it predicted obesity.
+
 <img width="552" height="470" alt="download (3)" src="https://github.com/user-attachments/assets/0b920e6c-6c64-419e-bb87-9e4bc21286e9" />
 
 
