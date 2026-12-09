@@ -48,3 +48,18 @@ Another difficulty or something I had considered is the relationship between hei
 
 ## Performance Comparison
 
+Accuracy was used to compare both the Logistic Regression and XGBoost. The Kaggle competition score was also used to compare the XGBoost with other models that have been submitted.
+
+| Model | Accuracy Score |
+| --- | --- | --- |
+| Linear Regression | 86.85% |
+| XGBoost | 91.06% |
+
+XGBoost performed better by 4.21% when compared to logistic regreesion
+
+| Kaggle Leaderboard | Accuracy Score |
+| --- | --- | --- |
+| Public Leaderboard | 0.91473 |
+| Private Leaderboard | 0.90480 |
+
+
