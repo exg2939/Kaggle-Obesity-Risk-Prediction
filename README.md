@@ -1,7 +1,7 @@
 # Kaggle-Obesity-Risk-Prediction
 Machine learning classification of obesity risk using demographic, biological, and lifestyle data
 
-## Project Overview
+# Project Overview
 
 This project used machine learning to predict the risk of obesity in individuals using demographic, lifestyle, and biological data. The main goal of this project is to explore the relationship between different factors and how accurately they can predict obesity. Using this dataset from Kaggle, I performed exploratory data analysis, processed categorical and numerical data, and finally developed a classification model for the obesity levels used. I used logistic regression as well as XGBoost. XGBoost achieved a validation rate of 91.06%, which outperform logistic regression which had a validation rate of 86.85%. This shows me that XGBoost was better at identifying patterns in the dataset. After submitting it on Kaggle, the model achieved a public leaderboard accuracy of 91.47% and a private leaderboard accuracy of 90.48%
 
@@ -11,7 +11,7 @@ This dataset came from Multi-Class Prediction of Obesity Risk, Kaggle Playground
 
 The prediction target is N0beyesdad, which is a categorical variable containing the seven obesity classes in this dataset. Before actually training the models I removed the ID column and also separated all categorical and numerical data. I also had to use StandardScalar to standardize numerical features.
 
-## Images
+## Data Visualization
 
 
 <img width="1188" height="590" alt="download" src="https://github.com/user-attachments/assets/f4fe87b3-2a90-4a90-b062-9c241ff9a7b2" />
@@ -36,15 +36,15 @@ The project was created as a multiclass classification task on Kaggle. The input
 
 Two classification models were used for this project, Logistic Regression which was used as the baseline model and XGBoost used as an additional model. Numerical variables were standardized and categorical variables were one hot coded, and the training dataset was divided into 80% training and 20% validation set using stratified sampling.
 
-# Training
+## Training
 
 Logistic Regression was used as the baseline model, then XGBoost was used to if a more complex model could potentially create more accurate results. The XGBoost model used 300 estimators, a maximum tree depth of 6, and a learning rate of 0.05. Subsampling and column sampling were both set at 0.8. These parameters were selected with the help of an LLM
 
-# Difficulties and Limitations
+## Difficulties and Limitations
 
 One challenge faced was the difficulty in differentiating between similar classes. As we saw in the confusion matrix Overweight Type I and Overweight Type II were sometimes confused with each other, which could suggest these 2 classes may share some characteristics with each other which could make them harder to differentiate.
 
 Another difficulty or something I had considered is the relationship between height and weight with obesity class. Since these measurements are often already used as BMI, they could provide more than enough information to classify the data. Meaning the models performance should not be used as evidence that lifestyle characteristics can determine obesity classification on their own.
 
-# Performance Comparison
+## Performance Comparison
 
