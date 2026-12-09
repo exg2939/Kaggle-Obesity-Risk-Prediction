@@ -74,7 +74,7 @@ Two classification models were used for this project, Logistic Regression which 
 
 ## Training
 
-Logistic Regression was used as the baseline model, then XGBoost was used to if a more complex model could potentially create more accurate results. The XGBoost model used 300 estimators, a maximum tree depth of 6, and a learning rate of 0.05. Subsampling and column sampling were both set at 0.8. These parameters were selected with the help of an LLM
+Logistic Regression was used as the baseline model, then XGBoost was used to if a more complex model could potentially create more accurate results. The XGBoost model used 300 estimators, a maximum tree depth of 6, and a learning rate of 0.05. Subsampling and column sampling were both set at 0.8. 
 
 ## Difficulties and Limitations
 
