@@ -3,7 +3,7 @@ Machine learning classification of obesity risk using demographic, biological, a
 
 ## Project Overview
 
-This project used machine learning to predict the risk of obesity in individuals using demographic, lifestyle, and biological data. The main goal of this project is to explore the relationship between different factors and how accurately they can predict obesity. Using this dataset from Kaggle, I performed exploratory data analysis, processed categorical and numerical data, and finally developed a classification model for the obesity levels used. I used logistic regression as well as XGBoost. XGBoost achieved a validation rate of 91.06%, which outperform logistic regression which had a validation rate of 86.85%. This shows me that XGBoost was better at identifying patterns in the dataset.
+This project used machine learning to predict the risk of obesity in individuals using demographic, lifestyle, and biological data. The main goal of this project is to explore the relationship between different factors and how accurately they can predict obesity. Using this dataset from Kaggle, I performed exploratory data analysis, processed categorical and numerical data, and finally developed a classification model for the obesity levels used. I used logistic regression as well as XGBoost. XGBoost achieved a validation rate of 91.06%, which outperform logistic regression which had a validation rate of 86.85%. This shows me that XGBoost was better at identifying patterns in the dataset. After submitting it on Kaggle, the model achieved a public leaderboard accuracy of 91.47% and a private leaderboard accuracy of 90.48%
 
 ## Dataset
 
@@ -29,3 +29,13 @@ This graph shows us which features contributed the most to the XGBoost model's p
 <img width="552" height="470" alt="download (3)" src="https://github.com/user-attachments/assets/0b920e6c-6c64-419e-bb87-9e4bc21286e9" />
 
 This confusion matrix shows us how accurately XGBoost classified all of the obesity classes. The model performed best when identifying obesity type 3, with 806 correct predictions. Most misclassification happened between overweight level I and II, which tells me that it struggled the most differentiating between these 2 classes. But overall the diagonal pattern in this chart shows us that it performed well.
+
+## Problem Formulation
+
+The project was created as a multiclass classification task on Kaggle. The input variables involved demographic,  biological, and lifestyle characteristics including, gender, weight, height, eating habits, and physical activity. The output is  N0Beyesdas, which is what classifies the obesity classes.
+
+Two classification models were used for this project, Logistic Regression which was used as the baseline model and XGBoost used as an additional model. Numerical variables were standardized and categorical variables were one hot coded, and the training dataset was divided into 80% training and 20% validation set using stratified sampling.
+
+## Difficulties and Limitations
+
+
