@@ -11,6 +11,28 @@ This dataset came from Multi-Class Prediction of Obesity Risk, Kaggle Playground
 
 The prediction target is N0beyesdad, which is a categorical variable containing the seven obesity classes in this dataset. Before actually training the models I removed the ID column and also separated all categorical and numerical data. I also had to use StandardScalar to standardize numerical features.
 
+Numerical variables
+Variable	Description	Type
+Age	Individual's age	Numerical
+Height	Individual's height	Numerical
+Weight	Individual's weight	Numerical
+FCVC	Frequency of vegetable consumption	Numerical/ordinal
+NCP	Number of main meals per day	Numerical
+CH2O	Daily water consumption	Numerical/ordinal
+FAF	Frequency of physical activity	Numerical/ordinal
+TUE	Time using technological devices	Numerical/ordinal
+
+Categorical variables
+Variable	Description	Type
+Gender	Gender	Categorical
+family_history_with_overweight	Family history of overweight	Categorical
+FAVC	Frequent consumption of high-calorie food	Categorical
+CAEC	Food consumption between meals	Categorical
+SMOKE	Smoking status	Categorical
+SCC	Monitoring of calorie consumption	Categorical
+CALC	Alcohol consumption frequency	Categorical
+MTRANS	Main mode of transportation	Categorical
+
 ## Data Visualization
 
 
