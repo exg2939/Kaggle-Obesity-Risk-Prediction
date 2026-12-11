@@ -88,9 +88,13 @@ This confusion matrix shows us how accurately XGBoost classified all of the obes
 
 ## Problem Formulation
 
-The project was created as a multiclass classification task on Kaggle. The input variables involved demographic,  biological, and lifestyle characteristics including, gender, weight, height, eating habits, and physical activity. The output is  N0Beyesdas, which is what classifies the obesity classes.
+The project was created as a multiclass classification task. The main goal was to use physical, lifestyle, and biological data to predict to predict an individuals obesity classification. 
 
-Two classification models were used for this project, Logistic Regression which was used as the baseline model and XGBoost used as an additional model. Numerical variables were standardized and categorical variables were one hot coded, and the training dataset was divided into 80% training and 20% validation set using stratified sampling.
+The input variables involved 16 features that involved demographic,  biological, and lifestyle characteristics including, gender, weight, height, eating habits, and physical activity. The output is  N0Beyesdas, which is what classifies the obesity classes ranging from Insufficient Weight to Obesity Type III.
+
+Two classification models were used for this project, Logistic Regression which was used as the baseline model to establish a performance benchmark. XGBoost was used as an additional model, to see if a more complex model could more accurately predict obesity. 
+
+The original training dataset was divided into 80% training and 20% testing using stratified sampling. Model performance was evaluated with validation accuracy, and other evaluation emtrics like a confusion matrix were used. After the better model was selected, I then used the model on the test dataset, which did not contain the class labels.
 
 ## Training
 
