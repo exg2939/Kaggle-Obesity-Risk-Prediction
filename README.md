@@ -18,6 +18,18 @@ The prediction target is N0beyesdad, which is a categorical variable containing 
 | train.csv | 20,758 | 18 | Contains predictor variables and target class |
 | test.csv | 13,840 | 17 | Contains predictor variables without target class |
 
+#### Target Variable
+
+The prediction target is N0beyesdad, a categorical variable that represents the 7 classes of weight/obesity
+
+1. Insufficient Weight
+2. Normal Weight
+3. Overweight Level I
+4. Overweight Level II
+5. Obesity Type I
+6. Obesity Type II
+7. Obesity Type III
+
 ## Feature Overview
 
 The dataset contains 16 predictor variables, consisting of 8 numerical and 8 categorical features. These variables describe demographic, physical, and lifestyle characteristics used to predict obesity classification.
