@@ -26,6 +26,10 @@ The prediction target is N0beyesdad, a categorical variable that represents the 
 6. Obesity Type II
 7. Obesity Type III
 
+<img width="1188" height="590" alt="download" src="https://github.com/user-attachments/assets/f4fe87b3-2a90-4a90-b062-9c241ff9a7b2" />
+
+This figure shows the distribution of all the obesity classes in the training dataset. Obesity Type III represented the largest group in this dataset, followed by obesity type II and normal weight. Meanwhile overweight I and II represented the smallest groups in this dataset.
+
 ### Feature Overview
 
 The dataset contains 16 predictor variables, consisting of 8 numerical and 8 categorical features. These variables describe demographic, physical, and lifestyle characteristics used to predict obesity classification.
@@ -69,10 +73,6 @@ Finally, the training dataset was divided into 80% training set and 20% testing 
 
 ## Data Visualization
 
-
-<img width="1188" height="590" alt="download" src="https://github.com/user-attachments/assets/f4fe87b3-2a90-4a90-b062-9c241ff9a7b2" />
-
-This figure shows the distribution of all the obesity classes in the training dataset. Obesity Type III represented the largest group in this dataset, followed by obesity type II and normal weight. Meanwhile overweight I and II represented the smallest groups in this dataset.
 
 <img width="1097" height="790" alt="download (1)" src="https://github.com/user-attachments/assets/651f4e90-b06b-4ae0-b367-69f71214bca1" />
 
