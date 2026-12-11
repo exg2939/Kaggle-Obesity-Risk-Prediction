@@ -98,7 +98,35 @@ The original training dataset was divided into 80% training and 20% testing usin
 
 ## Training
 
-Logistic Regression was used as the baseline model, then XGBoost was used to if a more complex model could potentially create more accurate results. The XGBoost model used 300 estimators, a maximum tree depth of 6, and a learning rate of 0.05. Subsampling and column sampling were both set at 0.8. 
+Logistic Regression was used as the baseline model, then XGBoost was used to if a more complex model could potentially create more accurate results. 
+
+#### Logistic Regression
+
+Logistic Regression was used as the baseline model to establish an initial benchmark. It provided a good starting point for me to see whether a more complex model would perform better and achieve a higher validation accuracy.
+
+This model achieved a 86.85% validation accuracy
+
+#### XGBoost
+
+XGBoost was selected as the second model to determine whether a more complex model could possibly improve classification performance. Unlike Logistic Regression, XGBoost uses a tree-based algorithm, with each new tree attempting to improve on the previous one.
+
+These parameters were used:
+
+| Parameter | Value |
+|---|---:|
+| Estimators | 300 |
+| Max Depth | 6 |
+| Learning Rate | 0.05 |
+| Subsample | 0.8 |
+| Column Sample | 0.8 |
+| Random State | 42 |
+
+These parameters were selected as reasonable setting based on research of other projects and LLMs.
+
+XGBoost obtained a 91.06 validation accuracy, performing 4.21% better than Logistic Regression
+
+Due to its better performance, XGBoost was selected as the final model and used for the testing dataset.
+
 
 ## Difficulties and Limitations
 
