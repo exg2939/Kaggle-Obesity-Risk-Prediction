@@ -130,9 +130,11 @@ Due to its better performance, XGBoost was selected as the final model and used 
 
 ## Difficulties and Limitations
 
-One challenge faced was the difficulty in differentiating between similar classes. As we saw in the confusion matrix Overweight Type I and Overweight Type II were sometimes confused with each other, which could suggest these 2 classes may share some characteristics with each other which could make them harder to differentiate.
+One of the main challenges was distinguishing between obesity classes with similar characteristics. As we can see in the confusion matrix below, XGBoost confused Overweight level I and Overweight Level II the most. This likely means the 2 groups share similar characteristics and XGBoost had a tougher time differentiating between the two.
 
-Another difficulty or something I had considered is the relationship between height and weight with obesity class. Since these measurements are often already used as BMI, they could provide more than enough information to classify the data. Meaning the models performance should not be used as evidence that lifestyle characteristics can determine obesity classification on their own.
+Another limitation or concern I had is the relationship between weight, height, and obesity classification. Since weight and height are essentially what create a BMI score, they may over power other features in this dataset for predicting obesity levels. Which could mean lifestyle factors may also not have a high accuracy, and the model could have used height and weight more than other features for this reason.
+
+I also had some trouble setting up the parameters which made me have to do some more research on the parameters I should set up through online research and LLMs.
 
 ## Performance Comparison
 
