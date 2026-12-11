@@ -13,8 +13,10 @@ The prediction target is N0beyesdad, which is a categorical variable containing 
 
 
 
-Rows: 13,840
-Columns: 17
+| Dataset | Rows | Columns | Description |
+|---|---|---|---|
+| train.csv | 20,758 | 18 | Contains predictor variables and target class |
+| test.csv | 13,840 | 17 | Contains predictor variables without target class |
 
 ## Feature Overview
 
