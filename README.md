@@ -64,6 +64,11 @@ These histograms show the distribution of the 8 numerical variables in this data
 | CALC | Frequency of alcohol consumption | Categorical |
 | MTRANS | Main mode of transportation | Categorical |
 
+<img width="1589" height="1990" alt="Categorical Variables by Class" src="https://github.com/user-attachments/assets/90f90188-cc07-4a89-be44-03c40831b8ba" />
+
+These graphs compare the 8 categorical variables in this dataset across the 7 obesity/weight classes. Family history was the most noticable or eye catching graph on here, with a large part of the dataset having family history of obesity, and most of the people who do, are overweight or are in a class of obesity. Other categorical variables such as frequency of high calorie foods (FAVC) was also common across all of the groups
+
+Other variables such as frequency of meals (CAEC), alcohol consumption (CALC), and mode of transportation (MTRANS), showed differences in classes, but I did notice higher peaks in Obesity Class Type III for these. overall, these historgrams helped understand the data more and what I could expect.
 
 <img width="1097" height="790" alt="download (1)" src="https://github.com/user-attachments/assets/651f4e90-b06b-4ae0-b367-69f71214bca1" />
 
