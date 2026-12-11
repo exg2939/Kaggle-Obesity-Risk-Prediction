@@ -154,19 +154,22 @@ Using the test dataset the public leaderboard score was slightly higher than the
 
 ## Conclusion and Future Work
 
-This project showed how demographic, biological, and lifestyle characteristics all can be used to predict obesity classifications with this dataset. XGBoost outperformed the baseline model, Logistic Regression, achieving a validation accuracy of 91.06% and a public Kaggle score of 0.91473.
+This project showed how demographic, biological, and lifestyle characteristics all can be used to predict obesity classifications with this dataset. XGBoost outperformed the baseline model, Logistic Regression, achieving a validation accuracy of 91.06% and a public Kaggle score of 0.91473 when using the testing dataset.
 
 The most important features for this model happened to be Gender and Weight in this models ability to predict the risk of obesity, but it used several variables overall to do it. But we did see the model struggle a little more when it came to differentiating between similar classes, especially Overweigtht Type I and Overweight Type II.
 
-If I continued this project, I would for a way to improve the accuracy between similar classes to reduce the confusion between those 2. I would also like to see how well it'd perform with data outside of this dataset to put it to a real world test.
+If I continued this project, I would for a way to improve the accuracy between similar classes to reduce the confusion between those two, by potentially editing the parameters to some that could may suit the dataset more. I would also like to see how well it'd perform with data outside of this dataset to put it to a real world test.
+
+Overall, this project allowed me to apply data science and machine learning skills into my major of Exercise Science, by distinguishing between different weight classes and looking at different features such as physical activity, water consumptions, and more.
 
 ### How to Reproduce Results
 
 The project was developed in Python with Colab. To reproduce analysis and results:
-1. Download in the files (test (2).csv and train (2).csv)
-2. Open the notebook in Colab
-3. Upload both datasets
-4. Run the notebook in order
+1. Download train.csv and test.csv from the Kaggle competition page found in the citations below
+2. Download or clone the repository
+3. Open Obesity_Risk_Kaggle_Project.ipynb in Colab
+4. Upload both datasets into the notebook
+5. Run notebook cells in order
 
 ### File Overview
 
