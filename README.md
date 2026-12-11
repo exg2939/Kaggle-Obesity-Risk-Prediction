@@ -136,21 +136,21 @@ I also had some trouble setting up the parameters which made me have to do some 
 
 ## Performance Comparison
 
-Accuracy was used to compare both the Logistic Regression and XGBoost. The Kaggle competition score was also used to compare the XGBoost with other models that have been submitted.
+The performance of Logistic Regression vs XGBoost was compared using the accuracy on the 20% validation dataset. This allowed me to use observations that were not initially used when performing the training.
 
 | Model | Accuracy Score |
 |---|---:|
 | Logistic Regression | 86.85% |
 | XGBoost | 91.06% |
 
-XGBoost performed better by 4.21% when compared to logistic regreesion
+XGBoost performed better by 4.21% when compared to logistic regreesion.
 
 | Kaggle Leaderboard | Accuracy Score |
 | --- | ---:|
 | Public Leaderboard | 0.91473 |
 | Private Leaderboard | 0.90480 |
 
-The public leaderboard score was slightly higher than the private leaderboard. The results also seemed to consistent with other models that were submitted.
+Using the test dataset the public leaderboard score was slightly higher than the private leaderboard. The results also seemed to consistent with other models that were submitted.
 
 ## Conclusion and Future Work
 
