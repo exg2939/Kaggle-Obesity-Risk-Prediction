@@ -82,10 +82,6 @@ This correlation heatmap shows the relationships between between numerical value
 
 This graph shows us which features contributed the most to the XGBoost model's prediction. Gender (Female) had the highest importance, followed by weight and Gender (Male). Frequency of vegetable consumption (FCVC) was also one of the most important features for this model. Other variables, such as eating habits, family history of overweight, and water consumption were also important for the model. This shows us that the model relied on a combination of demographic, biological, and lifestyle data when it predicted obesity.
 
-<img width="552" height="470" alt="download (3)" src="https://github.com/user-attachments/assets/0b920e6c-6c64-419e-bb87-9e4bc21286e9" />
-
-This confusion matrix shows us how accurately XGBoost classified all of the obesity classes. The model performed best when identifying obesity type 3, with 806 correct predictions. Most misclassification happened between overweight level I and II, which tells me that it struggled the most differentiating between these 2 classes. But overall the diagonal pattern in this chart shows us that it performed well.
-
 ## Problem Formulation
 
 The project was created as a multiclass classification task. The main goal was to use physical, lifestyle, and biological data to predict to predict an individuals obesity classification. 
