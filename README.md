@@ -136,6 +136,8 @@ Another limitation or concern I had is the relationship between weight, height, 
 
 I also had some trouble setting up the parameters which made me have to do some more research on the parameters I should set up through online research and LLMs.
 
+<img width="552" height="470" alt="download (3)" src="https://github.com/user-attachments/assets/0b920e6c-6c64-419e-bb87-9e4bc21286e9" />
+
 ## Performance Comparison
 
 Accuracy was used to compare both the Logistic Regression and XGBoost. The Kaggle competition score was also used to compare the XGBoost with other models that have been submitted.
