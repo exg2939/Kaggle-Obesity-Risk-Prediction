@@ -176,20 +176,17 @@ The project was developed in Python with Colab. To reproduce analysis and result
 
 ### File Overview
 
-README.md
-  Project Description
-
-Obesity_Risk_Kaggle_Project.ipynb
-  Main notebook used to create the model
-
-Images
-  download(1).png
-  download(2).png
-  download(3).png
-
-Dataset
-  test(2).csv
-  train(2).csv
+| File | Description |
+|---|---:|
+| README.md | Project overview and explanation |
+| Obesity_Risk_Kaggle_Final_Project.ipynb | Jupyter Notebook |
+| train.csv | Training dataset from Kaggle |
+| test.csv | Testing dataset from Kaggle |
+| Obesity Class Distribution | Graph of 7 Obesity Classes |
+| Categorial Variables by Class | Histograms of Categorical Variables |
+| Spearman Correlation Graph | Heatmap of Correlation |
+| Top XGBoost Features | Most important features needed for XGBoost |
+| XGBoost Confusion Matrix | Confusion matrix for XGBoost |
   
 ### Citations
 
