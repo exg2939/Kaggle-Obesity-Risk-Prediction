@@ -78,10 +78,6 @@ Finally, the training dataset was divided into 80% training set and 20% testing 
 
 This correlation heatmap shows the relationships between between numerical values in the dataset. Weight and age had the highest correlation at 0.44, with weight and height not much behind at 0.42. Age had both of the two lowest correlations here with physical activity frequency (-0.28) and technology usage time (-0.30). The rest of the relationships in the heat map are relatively weak.
 
-<img width="1189" height="690" alt="download (2)" src="https://github.com/user-attachments/assets/de9a9680-1c56-4b44-978d-f59f641b5190" />
-
-This graph shows us which features contributed the most to the XGBoost model's prediction. Gender (Female) had the highest importance, followed by weight and Gender (Male). Frequency of vegetable consumption (FCVC) was also one of the most important features for this model. Other variables, such as eating habits, family history of overweight, and water consumption were also important for the model. This shows us that the model relied on a combination of demographic, biological, and lifestyle data when it predicted obesity.
-
 ## Problem Formulation
 
 The project was created as a multiclass classification task. The main goal was to use physical, lifestyle, and biological data to predict to predict an individuals obesity classification. 
@@ -123,6 +119,9 @@ XGBoost obtained a 91.06 validation accuracy, performing 4.21% better than Logis
 
 Due to its better performance, XGBoost was selected as the final model and used for the testing dataset.
 
+<img width="1189" height="690" alt="download (2)" src="https://github.com/user-attachments/assets/de9a9680-1c56-4b44-978d-f59f641b5190" />
+
+This graph shows us which features contributed the most to the XGBoost model's prediction. Gender (Female) had the highest importance, followed by weight and Gender (Male). Frequency of vegetable consumption (FCVC) was also one of the most important features for this model. Other variables, such as eating habits, family history of overweight, and water consumption were also important for the model. This shows us that the model relied on a combination of demographic, biological, and lifestyle data when it predicted obesity.
 
 ## Difficulties and Limitations
 
