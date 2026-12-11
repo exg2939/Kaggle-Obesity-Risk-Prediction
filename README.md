@@ -7,11 +7,7 @@ This project used machine learning to predict the risk of obesity in individuals
 
 ## Dataset
 
-This dataset came from Multi-Class Prediction of Obesity Risk, Kaggle Playground Series - Season 4, Episode 2. It contains biological, demographic, and lifestyle data, all of which may be associated with obesity levels.
-
-The prediction target is N0beyesdad, which is a categorical variable containing the seven obesity classes in this dataset. Before actually training the models I removed the ID column and also separated all categorical and numerical data. I also had to use StandardScalar to standardize numerical features. I used the IQR method to identify if there were any outliers, but no data seemed to be an error as all the outliers were in Age, and none of the values seemed like an error.
-
-
+This dataset came from Multi-Class Prediction of Obesity Risk, Kaggle Playground Series - Season 4, Episode 2. It contains biological, demographic, and lifestyle data, all of which may be associated with obesity levels and could possibly predict the level of obesity in someone. The dataset includes information about water consumption, physical activity, eating habits, and other lifestyle factors in day to day life.
 
 | Dataset | Rows | Columns | Description |
 |---|---|---|---|
@@ -30,11 +26,11 @@ The prediction target is N0beyesdad, a categorical variable that represents the 
 6. Obesity Type II
 7. Obesity Type III
 
-## Feature Overview
+### Feature Overview
 
 The dataset contains 16 predictor variables, consisting of 8 numerical and 8 categorical features. These variables describe demographic, physical, and lifestyle characteristics used to predict obesity classification.
 
-### Numerical Features
+#### Numerical Features
 
 | Variable | Description | Type |
 |---|---|---|
@@ -47,7 +43,7 @@ The dataset contains 16 predictor variables, consisting of 8 numerical and 8 cat
 | FAF | Frequency of physical activity | Numerical |
 | TUE | Time spent using technological devices | Numerical |
 
-### Categorical Features
+#### Categorical Features
 
 | Variable | Description | Type |
 |---|---|---|
@@ -59,6 +55,16 @@ The dataset contains 16 predictor variables, consisting of 8 numerical and 8 cat
 | SCC | Whether the individual monitors calorie consumption | Categorical |
 | CALC | Frequency of alcohol consumption | Categorical |
 | MTRANS | Main mode of transportation | Categorical |
+
+#### Data Preparation
+
+Before training the models I removed the ID column and separated the features into categorical and numerical variables. I checked the dataset for any missing values, repeats, etc and found no observations that could have required some type of correction.
+
+I also used the IQR method to identify any potential outliers in the dataset. Although some observations were found to be outliers, reviewing the data, it did not seem as if there had been any actual errors. Therefore, I kept the data the same, rather than removing or making any corrections to it. I also used StandardScalar for the numerical variables to standardize the data to their scales. For categorical features they were transformed with OneHot Encoder, which made it easier to use the categorical variables in a numerical format.
+
+Finally, the training dataset was divided into 80% training set and 20% testing set with stratified sampling. This alowed me to keep the general distribution of the original dataset.
+
+
 
 
 ## Data Visualization
