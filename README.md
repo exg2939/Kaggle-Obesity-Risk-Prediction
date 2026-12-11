@@ -47,6 +47,10 @@ The dataset contains 16 predictor variables, consisting of 8 numerical and 8 cat
 | FAF | Frequency of physical activity | Numerical |
 | TUE | Time spent using technological devices | Numerical |
 
+<img width="1789" height="889" alt="Disstribution of Numerical Variables" src="https://github.com/user-attachments/assets/d971bb63-74a5-4301-b8c0-3b8de47806ef" />
+
+These histograms show the distribution of the 8 numerical variables in this dataset. Age seems to be most prominent between 18-25, while height seems to have a very normal distribution, with a noticeable park around the middle. Weight also seemed to be very widespread across. Overall these histograms helped me find patterns in the data I am working with and how the numerical variables could affect the results.
+
 #### Categorical Features
 
 | Variable | Description | Type |
@@ -60,6 +64,11 @@ The dataset contains 16 predictor variables, consisting of 8 numerical and 8 cat
 | CALC | Frequency of alcohol consumption | Categorical |
 | MTRANS | Main mode of transportation | Categorical |
 
+
+<img width="1097" height="790" alt="download (1)" src="https://github.com/user-attachments/assets/651f4e90-b06b-4ae0-b367-69f71214bca1" />
+
+This correlation heatmap shows the relationships between between numerical values in the dataset. Weight and age had the highest correlation at 0.44, with weight and height not much behind at 0.42. Age had both of the two lowest correlations here with physical activity frequency (-0.28) and technology usage time (-0.30). The rest of the relationships in the heat map are relatively weak.
+
 #### Data Preparation
 
 Before training the models I removed the ID column and separated the features into categorical and numerical variables. I checked the dataset for any missing values, repeats, etc and found no observations that could have required some type of correction.
@@ -67,16 +76,6 @@ Before training the models I removed the ID column and separated the features in
 I also used the IQR method to identify any potential outliers in the dataset. Although some observations were found to be outliers, reviewing the data, it did not seem as if there had been any actual errors. Therefore, I kept the data the same, rather than removing or making any corrections to it. I also used StandardScalar for the numerical variables to standardize the data to their scales. For categorical features they were transformed with OneHot Encoder, which made it easier to use the categorical variables in a numerical format.
 
 Finally, the training dataset was divided into 80% training set and 20% testing set with stratified sampling. This alowed me to keep the general distribution of the original dataset.
-
-
-
-
-## Data Visualization
-
-
-<img width="1097" height="790" alt="download (1)" src="https://github.com/user-attachments/assets/651f4e90-b06b-4ae0-b367-69f71214bca1" />
-
-This correlation heatmap shows the relationships between between numerical values in the dataset. Weight and age had the highest correlation at 0.44, with weight and height not much behind at 0.42. Age had both of the two lowest correlations here with physical activity frequency (-0.28) and technology usage time (-0.30). The rest of the relationships in the heat map are relatively weak.
 
 ## Problem Formulation
 
